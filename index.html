@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>edit-Sui.com</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            color: #38bdf8;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+
+        .video-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .video-card {
+            background-color: #1e293b;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .iframe-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* Tỉ lệ 16:9 */
+            height: 0;
+            overflow: hidden;
+        }
+
+        .iframe-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-info h3 {
+            color: #f1f5f9;
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        .video-info p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sui Video</h1>
+        <p>3 video</p>
+    </header>
+
+    <main class="video-container">
+        <!-- Video 1 -->
+        <article class="video-card">
+            <div class="iframe-wrapper">
+                <iframe 
+                    src="1787021635999.mp4" 
+                    title="Sui Network Overview" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h3>1</h3>
+                <p>Sui的第一支视频.</p>
+            </div>
+        </article>
+
+        <!-- Video 2 -->
+        <article class="video-card">
+            <div class="iframe-wrapper">
+                <iframe 
+                    src="1787021647336.mp4" 
+                    title="Sui Move Language" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h3>2</h3>
+                <p>Sui的第二个视频.</p>
+            </div>
+        </article>
+
+        <!-- Video 3 -->
+        <article class="video-card">
+            <div class="iframe-wrapper">
+                <iframe 
+                    src="VID_20260818_095343_440.mp4" 
+                    title="Sui Ecosystem Apps" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="video-info">
+                <h3>3</h3>
+                <p>Sui的第三段视频.</p>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© Sui 的网站汇集了 18 个以上的视频。</p>
+    </footer>
+
+</body>
+</html>
